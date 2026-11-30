@@ -1,6 +1,6 @@
  ПлатФорм
 
- Timestamp is 6af0145c (Sun Nov  8 11:19:08 2026)
+ Timestamp is 6b0d68c7 (Mon Nov 30 17:15:03 2026)
 
  Preferred load address is 00400000
 
@@ -17145,14 +17145,14 @@
  0001:00013d4e       $LN30                      00414d4e     Additional.obj
  0001:00013d53       $LN29                      00414d53     Additional.obj
  0001:00013d5d       $LN28                      00414d5d     Additional.obj
- 0001:00014990       $LN48                      00415990     Additional.obj
- 0001:00014998       $LN47                      00415998     Additional.obj
- 0001:000149e0       $LN45                      004159e0     Additional.obj
- 0001:000149e2       $LN44                      004159e2     Additional.obj
- 0001:000149e6       $LN43                      004159e6     Additional.obj
- 0001:000149e9       $LN42                      004159e9     Additional.obj
- 0001:000149ec       $LN41                      004159ec     Additional.obj
- 0001:000149f4       $LN40                      004159f4     Additional.obj
+ 0001:00014994       $LN48                      00415994     Additional.obj
+ 0001:0001499c       $LN47                      0041599c     Additional.obj
+ 0001:000149e4       $LN45                      004159e4     Additional.obj
+ 0001:000149e6       $LN44                      004159e6     Additional.obj
+ 0001:000149ea       $LN43                      004159ea     Additional.obj
+ 0001:000149ed       $LN42                      004159ed     Additional.obj
+ 0001:000149f0       $LN41                      004159f0     Additional.obj
+ 0001:000149f8       $LN40                      004159f8     Additional.obj
  0001:00016a48       $LN163                     00417a48     Additional.obj
  0001:00016a50       $LN162                     00417a50     Additional.obj
  0001:00016aa4       $LN160                     00417aa4     Additional.obj
@@ -21119,36 +21119,36 @@
  0001:001fe6d4       $LN238                     005ff6d4     FreePcbView.obj
  0001:001fe6d7       $LN237                     005ff6d7     FreePcbView.obj
  0001:001fe6db       $LN236                     005ff6db     FreePcbView.obj
- 0001:00201638       $LN223                     00602638     FreePcbView.obj
- 0001:00201640       $LN222                     00602640     FreePcbView.obj
- 0001:00201790       $LN220                     00602790     FreePcbView.obj
- 0001:00201795       $LN219                     00602795     FreePcbView.obj
- 0001:00201798       $LN218                     00602798     FreePcbView.obj
- 0001:0020179c       $LN217                     0060279c     FreePcbView.obj
- 0001:002017a1       $LN216                     006027a1     FreePcbView.obj
- 0001:002017a6       $LN215                     006027a6     FreePcbView.obj
- 0001:002017ab       $LN214                     006027ab     FreePcbView.obj
- 0001:002017b0       $LN213                     006027b0     FreePcbView.obj
- 0001:002017b4       $LN212                     006027b4     FreePcbView.obj
- 0001:002017b6       $LN211                     006027b6     FreePcbView.obj
- 0001:002017b9       $LN210                     006027b9     FreePcbView.obj
- 0001:002017bb       $LN209                     006027bb     FreePcbView.obj
- 0001:002017bf       $LN208                     006027bf     FreePcbView.obj
- 0001:002017c4       $LN207                     006027c4     FreePcbView.obj
- 0001:002017c9       $LN206                     006027c9     FreePcbView.obj
- 0001:002017cd       $LN205                     006027cd     FreePcbView.obj
- 0001:002017d2       $LN204                     006027d2     FreePcbView.obj
- 0001:002017d7       $LN203                     006027d7     FreePcbView.obj
- 0001:002017dc       $LN202                     006027dc     FreePcbView.obj
- 0001:002017e1       $LN201                     006027e1     FreePcbView.obj
- 0001:002017e5       $LN200                     006027e5     FreePcbView.obj
- 0001:002017ea       $LN199                     006027ea     FreePcbView.obj
- 0001:002017ef       $LN198                     006027ef     FreePcbView.obj
- 0001:002017f4       $LN197                     006027f4     FreePcbView.obj
- 0001:002017f8       $LN196                     006027f8     FreePcbView.obj
- 0001:002017fa       $LN195                     006027fa     FreePcbView.obj
- 0001:002017fe       $LN194                     006027fe     FreePcbView.obj
- 0001:00201802       $LN193                     00602802     FreePcbView.obj
+ 0001:00201640       $LN224                     00602640     FreePcbView.obj
+ 0001:00201648       $LN223                     00602648     FreePcbView.obj
+ 0001:00201798       $LN221                     00602798     FreePcbView.obj
+ 0001:0020179d       $LN220                     0060279d     FreePcbView.obj
+ 0001:002017a0       $LN219                     006027a0     FreePcbView.obj
+ 0001:002017a4       $LN218                     006027a4     FreePcbView.obj
+ 0001:002017a9       $LN217                     006027a9     FreePcbView.obj
+ 0001:002017ae       $LN216                     006027ae     FreePcbView.obj
+ 0001:002017b3       $LN215                     006027b3     FreePcbView.obj
+ 0001:002017b8       $LN214                     006027b8     FreePcbView.obj
+ 0001:002017bc       $LN213                     006027bc     FreePcbView.obj
+ 0001:002017be       $LN212                     006027be     FreePcbView.obj
+ 0001:002017c1       $LN211                     006027c1     FreePcbView.obj
+ 0001:002017c3       $LN210                     006027c3     FreePcbView.obj
+ 0001:002017c7       $LN209                     006027c7     FreePcbView.obj
+ 0001:002017cc       $LN208                     006027cc     FreePcbView.obj
+ 0001:002017d1       $LN207                     006027d1     FreePcbView.obj
+ 0001:002017d5       $LN206                     006027d5     FreePcbView.obj
+ 0001:002017da       $LN205                     006027da     FreePcbView.obj
+ 0001:002017df       $LN204                     006027df     FreePcbView.obj
+ 0001:002017e4       $LN203                     006027e4     FreePcbView.obj
+ 0001:002017e9       $LN202                     006027e9     FreePcbView.obj
+ 0001:002017ed       $LN201                     006027ed     FreePcbView.obj
+ 0001:002017f2       $LN200                     006027f2     FreePcbView.obj
+ 0001:002017f7       $LN199                     006027f7     FreePcbView.obj
+ 0001:002017fc       $LN198                     006027fc     FreePcbView.obj
+ 0001:00201800       $LN197                     00602800     FreePcbView.obj
+ 0001:00201802       $LN196                     00602802     FreePcbView.obj
+ 0001:00201806       $LN195                     00602806     FreePcbView.obj
+ 0001:0020180a       $LN194                     0060280a     FreePcbView.obj
  0001:0020276c       $LN53                      0060376c     FreePcbView.obj
  0001:00202774       $LN52                      00603774     FreePcbView.obj
  0001:0020278c       $LN51                      0060378c     FreePcbView.obj

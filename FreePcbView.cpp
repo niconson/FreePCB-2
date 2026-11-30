@@ -21181,8 +21181,10 @@ void CFreePcbView::OnInfoBoxMess( int command, int n_str, CArray<CString> *str, 
 					{
 						bSUFF = 1;
 						ref = ref.Left( ref.GetLength() - 1 );
+						sel_p = NULL;
 					}
-					sel_p = m_Doc->m_plist->GetPart(ref);
+					else
+						sel_p = m_Doc->m_plist->GetPart(ref);
 				}
 				CString pin = "";
 				if( ns%4 == 0 )
