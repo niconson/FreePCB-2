@@ -9456,6 +9456,7 @@ void CFreePcbDoc::ClipOP ( int i )
 
 void CFreePcbDoc::OnProjectCombineBoard()
 {
+	m_view->CancelSelection();
 	ProjectCombineBoard( LAY_BOARD_OUTLINE );
 	ProjectCombineBoard( LAY_REFINE_TOP );
 	ProjectCombineBoard( LAY_REFINE_BOT );

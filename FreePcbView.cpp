@@ -21267,7 +21267,29 @@ void CFreePcbView::OnInfoBoxMess( int command, int n_str, CArray<CString> *str, 
 	{
 		mem_sel_count = -1;
 		CString ref = str->GetAt(0);
-		sel_p = m_Doc->m_plist->GetPart(ref);
+		if (ref.Right(1) == "?")
+		{
+			ref.Truncate(ref.GetLength() - 1);
+			while (true)
+			{
+				sel_p = m_Doc->m_plist->GetPart(ref + "A");
+				if (sel_p)
+					break;
+				sel_p = m_Doc->m_plist->GetPart(ref + "|A");
+				if (sel_p)
+					break;
+				sel_p = m_Doc->m_plist->GetPart(ref + "|1");
+				if (sel_p)
+					break;
+				sel_p = m_Doc->m_plist->GetPart(ref + "/1");
+				if (sel_p)
+					break;
+				sel_p = m_Doc->m_plist->GetPart(ref + "_1");
+				break;
+			} 
+		}
+		else
+			sel_p = m_Doc->m_plist->GetPart(ref);
 		if (sel_p)
 			if (sel_p->shape)
 			{
